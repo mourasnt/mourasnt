@@ -2,18 +2,35 @@
 
 # Willian Moura
 
-Backend Developer · Python & JavaScript
+Desenvolvedor Backend Python | FastAPI, Automação e Integração de Sistemas
 
 [![Email](https://img.shields.io/badge/Email-ws.prado%40icloud.com-1F3864?style=flat-square&logo=icloud&logoColor=white)](mailto:ws.prado@icloud.com)
 
 </div>
 
-Desenvolvedor backend autodidata, programando desde os 14 anos. Hoje sou referência técnica em tecnologia na empresa onde trabalho, atuando na criação e evolução de sistemas, automações e integrações usados em produção.
+Desenvolvedor de software autodidata, programando desde os 14 anos. Comecei em logística e migrei para tecnologia aplicando essa vivência de operação a sistemas reais. Hoje sou referência técnica interna na empresa onde trabalho, atuando na criação, evolução e manutenção de sistemas, automações e integrações usados em produção.
+
+## Projetos
+
+### Argos — Observabilidade, Integração e Automação
+Plataforma proprietária que substitui o acompanhamento fragmentado da operação em múltiplos sistemas por uma visão centralizada. Acompanha cerca de 400 cargas/dia e uma base de aproximadamente 500 motoristas e 600–700 veículos.
+
+- Centralização de dados que antes exigiam consultas em quatro ou cinco sistemas distintos
+- Previsibilidade de atrasos, cruzando posição/ETA de rastreamento com agendamento interno
+- Gestão de motoristas, proprietários, veículos e evidências operacionais
+- Módulo comercial para precificação automática de rotas a partir de planilhas Excel/CSV
+
+`Python` `FastAPI` `PostgreSQL` `Redis` `ARQ` `Next.js` `Docker` `GitHub Actions`
+
+### Automação Logística — Alocação e Distribuição de Cargas
+Automação que processa 900+ entregas por dia, substituindo um processo manual de programação e distribuição, com regras de alocação por região, prazo e custo de transferência entre bases.
+
+`VBA` `Excel`
 
 > [!NOTE]
-> Boa parte do meu trabalho roda em ambientes corporativos com código fechado por confidencialidade. Aqui você encontra meus projetos pessoais e experimentos.
+> Ambos os projetos rodam em ambientes corporativos, com código-fonte e dados fechados por confidencialidade. Os repositórios aqui no GitHub são meus projetos pessoais e experimentos.
 
-## O que eu uso no dia a dia
+## Stack
 
 **Backend**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -34,12 +51,6 @@ Desenvolvedor backend autodidata, programando desde os 14 anos. Hoje sou referê
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-## Foco atual
-
-- Backend em Python/FastAPI, com processamento de dados e integração de sistemas
-- Automação de processos operacionais e fiscais
-- Arquitetura de plataformas de observabilidade e integração em produção
 
 ## Estatísticas
 
